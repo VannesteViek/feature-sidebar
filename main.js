@@ -1,1 +1,1 @@
-console.log("sidebar script loaded")
+console.log("iets");
